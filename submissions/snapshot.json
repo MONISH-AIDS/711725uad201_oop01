@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:38:20Z",
+  "generated_at": "2026-12-17T08:42:56Z",
   "installation_id": "cb3ebbe7-25ab-4b29-8747-6a595bc821be",
   "integrity_flags": [],
-  "log_head_hash": "d9eaf71e9a542a7aa7981767d618f401cbc10f28bee5821aba31faa9e1016625",
-  "log_head_seq": 80,
-  "previous_commit": "a5975da36095e479f4bbbed2e31e3e1515ab872c",
-  "previous_snapshot_hash": "765514988eb73f63dd554e238785c06acc4dbbfe0edf91e60bc8733860f2ba25",
+  "log_head_hash": "869fe882f7c63ddd4acbd0c643119ffc3bb146d212d3b65d573e5b2c0d87738c",
+  "log_head_seq": 93,
+  "previous_commit": "eb41c01537caefcb53fac9c4a40480374a3860ea",
+  "previous_snapshot_hash": "9fd653033a73b77847a63b2e1ffeb4ca1078f47359fc684aef2311bcb10adfd0",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "d8bea6b4-412f-48d1-a8dd-267b7c24a25c",
+  "snapshot_id": "a34afad7-4d81-4211-923b-3f0044bba561",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -571,7 +571,10 @@
         ],
         "activities_passed": 12,
         "activities_total": 15,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 8000
+        },
         "module_id": "m4-polymorphism-abstraction"
       },
       {
@@ -783,7 +786,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 315
+    "xp_total": 325
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
